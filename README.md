@@ -1,2 +1,7 @@
 # meeting-room-booking
 Meeting room booking system using Java Spring Boot
+Containains two Spring Boot applications:
+
+Application                        Port                    Feature
+Meeting Room Booking System        8090         Manages rooms, users, facilities, and bookings
+Reporting Service                  8093         Retrieves booking data and generates booking summary reports
