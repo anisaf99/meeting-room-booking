@@ -1,4 +1,4 @@
-# meeting-room-booking
+# meeting-room-booking-system
 Meeting room booking system using Java Spring Boot
 Containains two Spring Boot applications:
 
